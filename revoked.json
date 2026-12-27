@@ -1,4 +1,4 @@
 {
-  "halt_all": true,
+  "halt_all": false,
   "revoked_machine_ids": []
 }
